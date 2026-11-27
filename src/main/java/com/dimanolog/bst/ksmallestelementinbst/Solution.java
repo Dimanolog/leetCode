@@ -7,7 +7,6 @@ public class Solution {
     private int count;
     private int result;
 
-
     public int kthSmallest(TreeNode root, int k) {
         if (root == null) {
             return 0;

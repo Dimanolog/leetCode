@@ -16,9 +16,6 @@ public class Solution {
                 .boxed()
                 .collect(Collectors.toMap(Function.identity(), v -> 1, Integer::sum));
 
-        duplicateMap.values().removeIf(value -> value <= 1);
-
-
         System.out.println(duplicateMap);
 
 
