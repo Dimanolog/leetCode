@@ -13,4 +13,18 @@ public class ListNode {
         val = x;
         next = listNode;
     }
+
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+
+        sb.append(val);
+
+        if (next != null) {
+            sb.append(',');
+            sb.append(next);
+        }
+
+        return sb.toString();
+    }
 }
